@@ -1,0 +1,6 @@
+platform,account,post_id,posted_at,content_type,caption,likes,comments,shares,saves,clicks,impressions,reach,followers
+facebook,demo_brand,fb_001,2026-04-02 18:05:00,image,"Weekend sale is live!",55,8,12,0,20,1800,1400,1018
+facebook,demo_brand,fb_002,2026-04-05 11:20:00,video,"How we pack every order #quality",78,9,6,0,12,2600,2000,1030
+facebook,demo_brand,fb_003,2026-04-07 21:00:00,image,"New arrivals this week",102,13,10,0,18,3100,2400,1044
+facebook,demo_brand,fb_004,2026-04-09 16:30:00,video,"Limited stock alert",140,22,21,0,40,4600,3500,1061
+facebook,demo_brand,fb_005,2026-04-11 10:05:00,image,"Top picks under ₹999",95,11,8,0,15,2900,2250,1070

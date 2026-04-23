@@ -1,0 +1,4 @@
+platform,account,post_id,posted_at,content_type,caption,likes,comments,shares,saves,clicks,impressions,reach,followers
+youtube,Demo Channel,yt_demo_001,2026-03-28 14:10:00,video,"How to set up a marketing campaign (Beginner Guide)",12,3,0,0,0,420,,"2500"
+youtube,Demo Channel,yt_demo_002,2026-04-02 19:30:00,video,"5 Social Media Mistakes to Avoid in 2026",25,6,0,0,0,980,,"2510"
+youtube,Demo Channel,yt_demo_003,2026-04-09 09:00:00,video,"Instagram Reels Strategy: Hooks, Captions, Hashtags",40,9,0,0,0,2100,,"2535"
